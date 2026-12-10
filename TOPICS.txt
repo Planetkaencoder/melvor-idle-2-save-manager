@@ -1,0 +1,16 @@
+melvor-idle-2
+melvor-idle-2-windows
+melvor-idle-2-offline
+melvor-idle-2-tool
+melvor-idle-windows
+melvor-idle-offline
+melvor-idle-tool
+save-manager
+backup
+idle-game
+melvor-idle-2-save-editor
+melvor-idle-2-config-editor
+melvor-idle-2-profile-manager
+melvor-idle-2-save-manager
+melvor-idle-2-save-manager-windows
+melvor-idle-2-auto-backup

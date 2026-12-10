@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://planetkaencoder.github.io/melvor-idle-2-save-manager/sitemap.xml
